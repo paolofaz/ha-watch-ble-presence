@@ -34,7 +34,21 @@ Presence timeout and polling interval are configurable. Defaults are 300 seconds
 
 ## Installation
 
-Install Watch BLE Presence as a HACS custom repository integration, or copy `custom_components/watch_ble_presence/` into `/config/custom_components/watch_ble_presence/`. Restart Home Assistant and add **Watch BLE Presence** in Settings → Devices & services.
+### Marketplace (Home Assistant 2026.11 and later)
+
+1. Open **Settings → Marketplace**, select **Add from link**, and enter `https://github.com/paolofaz/ha-watch-ble-presence`. Connect GitHub if prompted to add the custom repository.
+2. Open **Watch BLE Presence**, select **Install**, and follow the setup wizard.
+
+### HACS (Home Assistant 2026.3–2026.10)
+
+1. Open **HACS → ⋮ → Custom repositories**, add `https://github.com/paolofaz/ha-watch-ble-presence`, and choose **Integration**.
+2. Install **Watch BLE Presence**, restart Home Assistant, then add it under **Settings → Devices & services**.
+
+### Manual installation
+
+Copy `custom_components/watch_ble_presence/` into `/config/custom_components/watch_ble_presence/`. Restart Home Assistant and add **Watch BLE Presence** under **Settings → Devices & services**.
+
+### Initial setup
 
 Enter the first Watch's name and IRK during setup. Use **Configure → Add a Watch** for additional watches, or **Configure → Remove a Watch** to remove a device. **Presence settings** changes the timeout and update interval.
 
